@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vedic Dham Himalaya | योग रिट्रीट और वैदिक पूजा-पाठ</title>
+  <meta name="description" content="ऋषिकेश, उत्तराखंड में हिमालयन योग रिट्रीट, 7-दिवसीय ध्यान कार्यक्रम और वैदिक पूजा-पाठ के लिए Vedic Dham Himalaya से जुड़ें।" />
+  <style>
+    :root {
+      --primary: #1f4e43;
+      --primary-dark: #15362e;
+      --accent: #c88a2e;
+      --bg: #f8f6f1;
+      --card: #ffffff;
+      --text: #222624;
+      --muted: #5a635e;
+      --border: #e5dfd3;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    header {
+      background: rgba(255, 255, 255, 0.96);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      backdrop-filter: blur(8px);
+    }
+
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .brand {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-decoration: none;
+      letter-spacing: 0.2px;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    #google_translate_element {
+      display: inline-block;
+    }
+
+    .goog-te-gadget-simple {
+      background-color: var(--bg) !important;
+      border: 1px solid var(--border) !important;
+      border-radius: 6px !important;
+      padding: 4px 8px !important;
+      font-size: 0.85rem !important;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, rgba(21, 54, 46, 0.92), rgba(31, 78, 67, 0.86));
+      color: #ffffff;
+      text-align: center;
+      padding: 90px 20px 80px;
+    }
+
+    .hero-inner {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(200, 138, 46, 0.22);
+      border: 1px solid var(--accent);
+      color: #f6d59c;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4.5vw, 3.1rem);
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+
+    .hero p {
+      font-size: 1.08rem;
+      color: #e8efe9;
+      margin-bottom: 28px;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.15s, background 0.2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background-color: #b07724;
+    }
+
+    .btn-outline {
+      border: 1.5px solid #ffffff;
+      color: #ffffff;
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    section {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 64px 20px;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 40px;
+    }
+
+    .section-header h2 {
+      font-size: 2rem;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 26px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+    }
+
+    .card h3 {
+      color: var(--primary);
+      margin-bottom: 10px;
+      font-size: 1.25rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .highlight-box {
+      background: #ffffff;
+      border: 2px solid var(--accent);
+      border-radius: 14px;
+      padding: 34px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      box-shadow: 0 8px 24px rgba(200, 138, 46, 0.1);
+    }
+
+    .highlight-text {
+      flex: 1 1 320px;
+    }
+
+    .highlight-text h3 {
+      font-size: 1.55rem;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .highlight-text p {
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .contact-card {
+      background: var(--primary);
+      color: #ffffff;
+      border-radius: 14px;
+      padding: 40px 28px;
+      text-align: center;
+    }
+
+    .contact-card h2 {
+      font-size: 1.9rem;
+      margin-bottom: 10px;
+    }
+
+    .contact-card p {
+      color: #dfe9e5;
+      margin-bottom: 24px;
+    }
+
+    .contact-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 26px 20px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+      background: #ffffff;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      background-color: #25d366;
+      color: #ffffff;
+      padding: 12px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+      z-index: 999;
+    }
+
+    .whatsapp-float:hover {
+      background-color: #1fb858;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">Vedic Dham <span>Himalaya</span></a>
+      <nav>
+        <a href="#yoga-retreat">योग रिट्रीट</a>
+        <a href="#puja-path">वैदिक पूजा-पाठ</a>
+        <a href="#meditation-program">7-दिवसीय ध्यान</a>
+        <a href="#contact">संपर्क</a>
+        <div id="google_translate_element"></div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="badge">मुनिकीरेती • ऋषिकेश • उत्तराखंड</div>
+      <h1>हिमालयन योग रिट्रीट और वैदिक पूजा-पाठ</h1>
+      <p>हिमालय की शांत वादियों और माँ गंगा के पावन तट पर हठ योग, विन्यास योग, ध्यान साधना और पारंपरिक वैदिक अनुष्ठानों का अनुभव करें।</p>
+      <div class="btn-group">
+        <a href="https://wa.me/917248114652?text=Namaste%20Vedic%20Dham%20Himalaya%2C%20mujhe%20jaankari%20chahiye." target="_blank" class="btn btn-primary">WhatsApp पर बुक करें</a>
+        <a href="#yoga-retreat" class="btn btn-outline">कार्यक्रम देखें</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="yoga-retreat">
+    <div class="section-header">
+      <h2>हिमालयन योग और ध्यान रिट्रीट</h2>
+      <p>शारीरिक, मानसिक और आध्यात्मिक संतुलन के लिए अनुभवी मार्गदर्शन में योग अभ्यास।</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <h3>हठ और विन्यास योग</h3>
+        <p>पारंपरिक आसनों, प्राणायाम और शरीर के लचीलेपन व शक्ति को बढ़ाने वाले दैनिक सत्र।</p>
+      </div>
+      <div class="card">
+        <h3>माइंडफुलनेस और रिलैक्सेशन ध्यान</h3>
+        <p>मानसिक शांति, तनाव मुक्ति और गहरी एकाग्रता के लिए निर्देशित ध्यान अभ्यास।</p>
+      </div>
+      <div class="card">
+        <h3>हिमालयी यात्रा और प्रकृति</h3>
+        <p>ऋषिकेश और आसपास के शांत हिमालयी स्थलों में आध्यात्मिक वातावरण का अनुभव।</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="meditation-program">
+    <div class="highlight-box">
+      <div class="highlight-text">
+        <div class="badge" style="color: #8f5e16; background: #fff4e0; border-color: #c88a2e;">आगामी विशेष कार्यक्रम</div>
+        <h3>7-दिवसीय ध्यान कार्यक्रम</h3>
+        <p><strong>प्रारंभ तिथि:</strong> 10 जनवरी 2027</p>
+        <p><strong>विषय:</strong> मंत्र ध्यान, माइंडफुलनेस और रिलैक्सेशन ध्यान।</p>
+        <p><strong>स्थान:</strong> Vedic Dham Rishikesh (मुनिकीरेती, उत्तराखंड)</p>
+      </div>
+      <div>
+        <a href="https://wa.me/917248114652?text=Namaste%2C%20mujhe%2010%20January%202027%20se%20shuru%20hone%20wale%207-day%20meditation%20program%20ki%20jaankari%20chahiye." target="_blank" class="btn btn-primary">सीट बुक करें</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="puja-path">
+    <div class="section-header">
+      <h2>वैदिक पूजा-पाठ एवं अनुष्ठान</h2>
+      <p>शास्त्रों के अनुसार विधि-विधान से संपन्न कराए जाने वाले वैदिक पूजन।</p>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <h3>रुद्राभिषेक और महामृत्युंजय जप</h3>
+        <p>स्वास्थ्य, समृद्धि और सकारात्मक ऊर्जा के लिए विशेष वैदिक मंत्रोच्चारण और अभिषेक।</p>
+      </div>
+      <div class="card">
+        <h3>नवग्रह शांति और हवन</h3>
+        <p>ग्रह दोष निवारण, सुख-शांति और घर-परिवार की मंगलकामना के लिए शुद्ध वैदिक हवन।</p>
+      </div>
+      <div class="card">
+        <h3>गंगा तट पर विशेष पूजन</h3>
+        <p>व्यक्तिगत और पारिवारिक संकल्प के साथ माँ गंगा के पावन तट पर विधिपूर्वक पूजा।</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact-card">
+      <h2>संपर्क और बुकिंग</h2>
+      <p>योग रिट्रीट, 7-दिवसीय ध्यान कार्यक्रम या वैदिक पूजा-पाठ के लिए सीधे संपर्क करें।</p>
+      <div class="contact-links">
+        <a href="https://wa.me/917248114652" target="_blank" class="btn btn-primary">WhatsApp: +91 72481 14652</a>
+        <a href="mailto:vickybangwal888@gmail.com" class="btn btn-outline">vickybangwal888@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2027 Vedic Dham Himalaya • मुनिकीरेती, ऋषिकेश, टिहरी गढ़वाल, उत्तराखंड</p>
+  </footer>
+
+  <a href="https://wa.me/917248114652" target="_blank" class="whatsapp-float">WhatsApp करें</a>
+
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement(
+        {
+          pageLanguage: 'hi',
+          includedLanguages: 'en,hi,fr,de,es,ru,ja',
+          layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+        },
+        'google_translate_element'
+      );
+    }
+  </script>
+  <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+</html>
